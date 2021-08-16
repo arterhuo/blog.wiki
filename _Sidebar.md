@@ -6,7 +6,7 @@
   - [kafka扩容缩容迁移方案](/arterhuo/blog/wiki/Kafka扩容缩容方案)
 
 **elasticsearch**
-  - [es使用经验](/arterhuo/blog/wiki/Elasticsearch使用经验)
+  - [ES使用经验](/arterhuo/blog/wiki/Elasticsearch使用经验)
   - [Elasticsearch关于unassigned-shards修复](/arterhuo/blog/wiki/Elasticsearch关于unassigned-shards修复)
 
 **面试问题记录**
