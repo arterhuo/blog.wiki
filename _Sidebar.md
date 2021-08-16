@@ -3,6 +3,7 @@
   - [kafka不停机，迁移zookeeper到新集群](/arterhuo/blog/wiki/Kafka不停机迁移方案)
   - [kafka学习笔记](https://github.com/arterhuo/blog/issues/4)
   - [kafka学习](/arterhuo/blog/wiki/Kafka学习)
+  - [kafka扩容缩容迁移方案](/arterhuo/blog/wiki/Kafka扩容缩容方案)
 
 **elasticsearch**
   - [es使用经验](https://github.com/arterhuo/blog/issues/1)
