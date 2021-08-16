@@ -5,3 +5,5 @@
 
 **elasticsearch**
   - [es使用经验](https://github.com/arterhuo/blog/issues/1)
+**面试问题记录**
+  - [如何保证kafka稳定性](https://github.com/arterhuo/blog/wiki/%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98%E8%AE%B0%E5%BD%95)
