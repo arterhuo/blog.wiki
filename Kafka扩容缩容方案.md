@@ -25,6 +25,7 @@ kafka-reassign-partitions --zookeeper prd-zbka-001:2181/kafka/ka --reassignment-
   - 此方案优缺点
     - 优点： 简单省事，数据量不大的情况下，亦可限速，比较灵活
     - 缺点：数量大的时候，会导致不同的brokers之间重复的迁移数据，增大延长任务
+
 ##kafka加上cruise control可界面操作
   - 加入cruise control, 在界面上可以进行下架broker节点，均衡partitions
   - 此方案优缺点：
