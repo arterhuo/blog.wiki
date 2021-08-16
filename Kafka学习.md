@@ -435,9 +435,9 @@ public class MyConsumerInterceptor implements ConsumerInterceptor {
 2. 页优化
 3. Zero-Copy
 
-{F226033}
+![](/arterhuo/blog/blob/master/zero-copy1.png)
 
-{F226034}
+![](/arterhuo/blog/blob/master/zero-copy2.png)
 
 ​			                                                                          注：盗图侵删
 
