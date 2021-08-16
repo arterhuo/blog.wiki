@@ -1,4 +1,4 @@
-##官方命令行工具
+## 官方命令行工具
     - 编写需要移动的topic文件
 ```
 --topics-to-move-json-file 指定JSON格式配置文件 topics.json
@@ -26,7 +26,7 @@ kafka-reassign-partitions --zookeeper prd-zbka-001:2181/kafka/ka --reassignment-
     - 优点： 简单省事，数据量不大的情况下，亦可限速，比较灵活
     - 缺点：数量大的时候，会导致不同的brokers之间重复的迁移数据，增大延长任务
 
-##kafka加上cruise control可界面操作
+## kafka加上cruise control可界面操作
   - 加入cruise control, 在界面上可以进行下架broker节点，均衡partitions
   - 此方案优缺点：
     - 优点：有界面操作，且有和broker节点的partitions分布，能够做到brokers之间的partitions均衡
@@ -35,7 +35,7 @@ kafka-reassign-partitions --zookeeper prd-zbka-001:2181/kafka/ka --reassignment-
          - 界面均衡对于均衡能配置partitions数量的限制，但是不可配置限制速率。单个partitions过大，移动过程中会导致磁盘io被吃满。
 {F293176 size=full}
 
-##在官方命令工具基础上，编写脚本，精确计算partitions分布 
+## 在官方命令工具基础上，编写脚本，精确计算partitions分布 
   - kafka-topics --zookeeper pre-zbka-003:2181/kafka/ka --describe |grep -i "leader: " > topics_leader.txt
 ```
 	Topic: zb-dialogue-grpc-session-all-in-one	Partition: 73	Leader: 14	Replicas: 14,10	Isr: 10,14
