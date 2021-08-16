@@ -18,7 +18,8 @@
 
 先看一下没解耦前的情况，假设A、B、C、D系统，A系统的发生变化需要通知B、C、D系统进行变更
 
-{F226017}
+
+![](/arterhuo/blog/blob/master/preview-image-20200816184016812.png)
 
 上述有两个问题
 
@@ -28,7 +29,7 @@
 
 使用MQ进行解耦之后
 
-{F226018}
+![](/arterhuo/blog/blob/master/preview-image-20200816184041763.png)
 
 1. 增删系统只需要和MQ交互，不会影响其他链路系统
 2. 非A系统的技术职责有MQ来负责
@@ -43,11 +44,11 @@
 
 MQ优秀的性能和高吞吐量经常用于秒杀的场景。通常情况下db的性能是远低于mq的，将数据异步打到MQ上，然后系统根据自己的承载能力去拉去消息进行消费
 
-{F226019}
+![](/arterhuo/blog/blob/master/image-20200816193619556.png)
 
 #### 本地消息表
 
-{F226020}
+![](/arterhuo/blog/blob/master/本地消费表.png)
 
 利用来`事务` + `定时任务` 的方式保证最终一致性
 
@@ -67,9 +68,9 @@ kafka是LinkedIn公司采用Scala语言开发的多副本、多分区且基于Zo
 
 单机情况下并不需要引入MQ，但是也存在和上述场景类似的现象，有些文章也将`观察者模式 等于 发布订阅模式`，因为只是场景不同，本质来说都是`感应变化，响应变化`。`发布订阅模式`的使用相当广泛，阻塞队列就使用了此模式
 
-{F226025}
+![](/arterhuo/blog/blob/master/观察者模式.png)
 
-{F226026}
+![](/arterhuo/blog/blob/master/生产者消费模式.png)
 
 #### kafka架构图
 
@@ -77,7 +78,7 @@ kafka是LinkedIn公司采用Scala语言开发的多副本、多分区且基于Zo
 
 
 
-{F226027}
+![](/arterhuo/blog/blob/master/架构图.png)
 注：盗图侵删
 
 1. Producer（生产者) 发送消息到broker
@@ -89,7 +90,7 @@ kafka是LinkedIn公司采用Scala语言开发的多副本、多分区且基于Zo
 
 ##### 生产者整体架构
 
-{F226028}
+![](/arterhuo/blog/blob/master/生产者整体架构图.png)
 
  注：盗图侵删
 
@@ -394,7 +395,7 @@ public class MyConsumerInterceptor implements ConsumerInterceptor {
 
 消息依次写入分区之中，每个分区保存一部分消息，分区支持在线增加和删除操作，提供伸缩性和水平扩展能力。同时为了保证`可靠性`采用了常见的`冗余副本`方式
 
-{F226030}
+![](/arterhuo/blog/blob/master/主题和分区.png)
 
 ​			                                                                          注：盗图侵删
 
@@ -411,7 +412,7 @@ public class MyConsumerInterceptor implements ConsumerInterceptor {
 
 同时由于副本的存在，对消费者可见的数据应该由副本的最低值`HW`决定(可配置)
 
-{F226031}
+![](/arterhuo/blog/blob/master/isr.png)
 
 
 
@@ -419,7 +420,7 @@ public class MyConsumerInterceptor implements ConsumerInterceptor {
 
 主题和分区是逻辑上的概念，避免文件过大，实际存储是以`LogSement`的形式存储
 
-{F226032}
+![](/arterhuo/blog/blob/master/逻辑概念.png)
 
 `.log` ：文件保存了对应的数据
 
