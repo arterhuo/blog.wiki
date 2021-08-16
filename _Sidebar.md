@@ -6,7 +6,7 @@
   - [kafka扩容缩容迁移方案](/arterhuo/blog/wiki/Kafka扩容缩容方案)
 
 **elasticsearch**
-  - [es使用经验](https://github.com/arterhuo/blog/issues/1)
+  - [es使用经验](/arterhuo/blog/wiki/Elasticsearch使用经验)
 
 **面试问题记录**
   - [如何保证kafka稳定性](/arterhuo/blog/wiki/%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98%E8%AE%B0%E5%BD%95)
