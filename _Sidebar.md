@@ -7,6 +7,7 @@
 
 **elasticsearch**
   - [es使用经验](/arterhuo/blog/wiki/Elasticsearch使用经验)
+  - [Elasticsearch关于unassigned-shards修复](/arterhuo/blog/wiki/Elasticsearch关于unassigned-shards修复)
 
 **面试问题记录**
   - [如何保证kafka稳定性](/arterhuo/blog/wiki/%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98%E8%AE%B0%E5%BD%95)
